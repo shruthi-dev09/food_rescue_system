@@ -159,3 +159,7 @@ Set a unique, random `JWT_SECRET` of at least 32 bytes in production, use HTTPS,
 For windows : .\backend\mvnw.cmd -f .\backend\pom.xml spring-boot:run "-Dspring-boot.run.profiles=dev"
 
 Mac : sh backend/mvnw -f backend/pom.xml spring-boot:run -Dspring-boot.run.profiles=dev
+
+## Live demo
+
+https://food-rescue-system-tbpk.onrender.com (may take a minute to wake up; demo data resets)
