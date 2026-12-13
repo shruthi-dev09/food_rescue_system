@@ -153,3 +153,9 @@ Example donation creation (times use ISO local date-time, for example `2026-11-0
 ```
 
 Set a unique, random `JWT_SECRET` of at least 32 bytes in production, use HTTPS, and configure `CORS_ALLOWED_ORIGINS` to only the deployed frontend origin.
+
+
+
+For windows : .\backend\mvnw.cmd -f .\backend\pom.xml spring-boot:run "-Dspring-boot.run.profiles=dev"
+
+Mac : sh backend/mvnw -f backend/pom.xml spring-boot:run -Dspring-boot.run.profiles=dev
